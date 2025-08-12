@@ -1,0 +1,1 @@
+export const STATUS_CHOICES = [{"id": 6, "title": "Active", "uid": "405a69b3-f219-4960-987c-12f91b5f028c", "type": 3}, {"id": 7, "title": "Inactive", "uid": "47b14d95-1e12-4a0f-b7c8-8549b118bf9c", "type": 3}];
